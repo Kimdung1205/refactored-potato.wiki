@@ -1,4 +1,4 @@
-
+![](https://scontent.fsgn2-6.fna.fbcdn.net/v/t39.30808-6/393225537_3686299141695427_2255476328852614804_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=5f2048&_nc_ohc=izXZbsHB8EsAX8DKpmc&_nc_ht=scontent.fsgn2-6.fna&oh=00_AfADmo1qTFdJj3WhBMYqy9AJiyzHxtQdSbgWaZ9f6Xalcw&oe=653258F7)
 Năm chị tôi học lớp 9, tôi mới là một cô bé đi đúng còn chưa vững và lúc nào cũng đòi bế, ẵm bồng. Tôi xem chị gái tôi như là người mẹ thứ hai. Từ thời hai ngàn lẻ mấy, gia đình nào cũng khó khăn lo lắng đủ ngày ba bữa cơm là điều hạnh phúc nhất. Vì lo miếng ăn cái mặc cho 3 anh chị em chúng tôi, bố mẹ tôi làm đầu tắt mặt tối để lại tôi cho người chị cả chăm lo. 
 
 Chị tôi là người con trưởng và được mẹ trao trọng trách trông nom các em. Ở người miền Đông chị gái sinh đầu tiên có tên gọi thân thuộc là “chị Hai”, người miền Bắc gọi là chị Cả. Nhưng dù cách gọi như thế nào đều là những cái tên gọi thân thương.
